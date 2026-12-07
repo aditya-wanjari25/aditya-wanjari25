@@ -2,23 +2,11 @@
 <!--  aditya wanjari — github profile readme        -->
 <!-- ============================================== -->
 
-<div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=soft&color=0d1117&height=140&section=header&text=aditya%20wanjari&fontSize=58&fontColor=ffffff&fontAlignY=55)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3500&pause=1000&color=8b949e&center=true&vCenter=true&width=700&lines=generative+ai+engineer;building+agentic+systems+that+ship)](https://git.io/typing-svg)
+## Arsenal
 
-</div>
-
----
-
-learn > ship > optimize > repeat
-
----
-
-## arsenal
-
-<div align="center">
+<!-- <div align="center"> -->
 
 #### languages
 ![python](https://img.shields.io/badge/python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -64,9 +52,9 @@ learn > ship > optimize > repeat
 
 ---
 
-## connect
+## Connect
 
-<div align="center">
+<!-- <div align="center"> -->
 
 [![linkedin](https://img.shields.io/badge/linkedin-0d1117?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aditya-wanjari/)
 [![email](https://img.shields.io/badge/email-0d1117?style=flat-square&logo=gmail&logoColor=white)](mailto:adityawanjari25@gmail.com)
